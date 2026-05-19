@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+*.log
+*.tmp
+.~lock.*#
+
+# Pandoc / conversion cruft
+html2pdf*.html
+html2pdf*.pdf
+
+# Helper scripts not part of the deliverable
+push_to_github.sh
+
+# Large raw NPS data — re-downloadable from data.gov, kept locally only
+data/raw/nps_main_data.csv
+data/raw/nps_main_state_data.csv
